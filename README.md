@@ -7,7 +7,6 @@
 ### 📬 Connect with me
 
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-important)](https://www.linkedin.com/in/fateh-muhammad/)
-[![Twitter Badge](https://img.shields.io/badge/-Twitter-blue)](https://twitter.com/FM__Sani)
 [![Github Badge](https://img.shields.io/badge/-Github-brightgreen)](https://github.com/FatehMuhammad/)
 [![Kaggle Badge](https://img.shields.io/badge/-Kaggle-green)](https://www.kaggle.com/fatehmuhammad/)
 [![Medium Badge](https://img.shields.io/badge/-Medium-informational)](https://fatehmuhammad.medium.com/)
